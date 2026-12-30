@@ -1,20 +1,50 @@
-<<<<<<< HEAD
-# green_pay
 
-A new Flutter project.
+# Green Pay - AppcloneProject
+
+A Flutter mobile application built with Dart and Flutter.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+### Requirements
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+- Android Emulator or Physical Device
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# AppcloneProject
->>>>>>> a70d516e117e3f14e823229831a054cc33ae4989
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/Froggy009/AppcloneProject.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd mobile_app
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## Technologies Used
+
+- Flutter
+- Dart
+
+## Resources
+
+- [Flutter Documentation](https://docs.flutter.dev/)
+- [Dart Documentation](https://dart.dev/guides)
